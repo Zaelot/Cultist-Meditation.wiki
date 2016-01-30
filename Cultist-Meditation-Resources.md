@@ -25,5 +25,8 @@ Considered twitch API & SDK (discontinued)
 * [Open Broadcaster Software](https://obsproject.com) _what twitch recommends to use instead_
 
 
+GGJ 2016
+* [Diversifiers](http://globalgamejam.org/news/ggj16-diversifiers-are)
+
 Theory
 * http://www.academia.edu/8574430/Twitch_Plays_Pokemon_A_Case_Study_in_Big_G_Games
