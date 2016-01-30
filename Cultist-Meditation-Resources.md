@@ -19,6 +19,13 @@ twitch
 * [twitch auth token](http://twitchapps.com/tmi/) _to connect to twitch_
 
 
+Unity Assets
+* 2D Standard assets
+* [2D Pack](https://www.assetstore.unity3d.com/en/#!/content/18684)
+* [Game Jam Menu](https://www.assetstore.unity3d.com/en/#!/content/40465)
+* [2D Roguelike](https://www.assetstore.unity3d.com/en/#!/content/29825)
+
+
 Considered twitch API & SDK (discontinued)
 * [twitch API](https://github.com/justintv/twitch-api)
 * [twitch SDK](https://github.com/mpoon/twitchbins)
