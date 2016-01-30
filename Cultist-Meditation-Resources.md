@@ -15,7 +15,7 @@ IRC
 
 twitch
 * [twitch chat filter for tpP](http://jpgohlke.github.io/twitch-chat-filter/chat_filter.user.js)
-* [twitch key](http://twitchapps.com/tmi/) _to connect to twitch_
+* [twitch auth token](http://twitchapps.com/tmi/) _to connect to twitch_
 
 
 Considered twitch API & SDK (discontinued)
