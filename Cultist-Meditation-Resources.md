@@ -4,6 +4,7 @@ Game connects to twitch via IRC bot. Original inspiration is [twitch](http://www
 
 Game
 * [Builds @ Unity Cloud](https://build.cloud.unity3d.com/orgs/kari-alatalo/projects/cultist-meditation/)
+* [Bot](http://twitch.moobot.tv/domestus#)
 
 IRC
 * [Tutorial: Twitch Plays Stream](http://www.wituz.com/tutorial-make-your-own-twitch-plays-stream.html)
