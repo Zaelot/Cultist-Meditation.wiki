@@ -23,3 +23,7 @@ Considered twitch API & SDK (discontinued)
 * [twitch SDK](https://github.com/mpoon/twitchbins)
 * [twitch SDK discussion](https://discuss.dev.twitch.tv/c/sdk)
 * [Open Broadcaster Software](https://obsproject.com) _what twitch recommends to use instead_
+
+
+Theory
+* http://www.academia.edu/8574430/Twitch_Plays_Pokemon_A_Case_Study_in_Big_G_Games
